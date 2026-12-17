@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "GuriPin",
+    "slug": "guripin-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.guripin.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "GuriPin uses your location to show your current position and calculate distance to houses in Mogadishu."
+      }
+    },
+    "android": {
+      "package": "com.guripin.app",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
